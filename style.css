@@ -1,0 +1,57 @@
+
+.titulo{
+    font-family: Tahoma;
+    text-align: center;
+    align-items: center;
+}
+
+.fundo{
+    background-color:#f1f1f1;
+    top: 0;
+    position: fixed;
+    width: 100%;
+    height: auto;
+}
+
+
+.img{
+    width:70%;
+    height: 70%;
+    
+    max-width: 80%;
+}
+
+
+.imagem{
+    display: flex;           /* alinha horizontalmente */              /* espaço entre os quadrados */
+    margin-top: 160px;
+    padding: 10px;
+    width: 98%;
+    justify-content: space-between;
+    overflow: hidden;
+ 
+}
+
+.quadrado{
+  display: flex;             /* ativa o flexbox */
+    justify-content: center;   /* centraliza horizontalmente */
+    align-items: center;       /* centraliza verticalmente */
+    background-color: #ff7cab;
+    width: 240px;
+    height: 240px;             /* altura fixa ajuda a centralizar verticalmente */
+    border-radius: 75px;
+    padding: 10px;
+    overflow: hidden;
+}
+
+footer{
+    background-color: #f1f1f1;
+    color: #7e7e7e;
+    position: fixed;
+    text-align: center;
+    padding: 30px;
+    width: 100%;
+    bottom: 0;
+    font-family: Tahoma;
+}
+
